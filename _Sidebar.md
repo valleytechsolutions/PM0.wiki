@@ -1,6 +1,8 @@
 **PM-Zero**
 
 - [Documentation home](Home)
+- [Visual tour](Visual-tour)
+- [Feature reference](Feature-reference)
 - [Getting started](Getting-started)
 - [Controls](Controls)
 - [Connections](Connections)
@@ -8,6 +10,9 @@
 - [Offline use and updates](Offline-use-and-updates)
 - [Firmware and recovery](Firmware-and-recovery)
 - [Troubleshooting](Troubleshooting)
+- [Files and privacy](Files-and-privacy)
+- [Maintenance and support](Maintenance-and-support)
+- [Architecture](Architecture)
 - [Status and limitations](Status-and-limitations)
 - [Development](Development)
 - [Credits](Credits)
